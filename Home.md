@@ -1,11 +1,11 @@
-Welcome to the Movie Picked Web Application V1.0!
+Welcome to Movie Picked Web Application V1.0!
 
 I created this application just to refresh my knowledge in the technologies that I have expertise.
 It was just for fun!
 
 But, what is Movie Picked?
 Movie Picked is Web Application in which you can find Movies, rate it and give a review of it. 
-I based this application on http://www.imdb.com/
+I based this application on the next page: http://www.imdb.com/
 
 You can find Movie Picked here:
 https://moviepicked.herokuapp.com/
