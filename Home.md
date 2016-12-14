@@ -1,4 +1,4 @@
-Welcome to Movie Picked Web Application V1.0!
+Welcome to Movie Picked Web Application v1.0!
 
 I created this application just to refresh my knowledge in the technologies that I have expertise.
 It was just for fun!
