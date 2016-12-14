@@ -1,9 +1,12 @@
 How Movie Picked works?
 
 Movie Picked provided three different level of users:
-1. User No Registred: you can search Movies and read Reviews. 
-2. User Registred: as a user, you can rate a Movie, Add/Update a Review, edit your Profile, change your Password, find other Users.
-3. Administrator: As an administrator, you can Delete a User, Add/Update/Delete Movies and you can do all that user does.
+
+1. Unregistered User: you can search Movies and read Reviews. 
+
+2. Registered User: as a user, you can rate a Movie, Add/Update a Review, edit your Profile, change your Password, find other Users.
+
+3. Administrator: as an administrator, you can Delete a User, Add/Update/Delete Movies and you can do all that user does.
 
 Information about...
 * All information is validated in the front and back-end
