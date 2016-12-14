@@ -7,5 +7,11 @@ But, what is Movie Picked?
 Movie Picked is Web Application in which you can find Movies, rate it and give a review of it. 
 I based this application on http://www.imdb.com/
 
+You can find Movie Picked here:
+https://moviepicked.herokuapp.com/
 
 
+Created by:
+Alan Quintero
+email: alan_q_b@hotmail.com
+LinkedIn: https://mx.linkedin.com/in/alan-quintero-a7770a87
