@@ -1,4 +1,4 @@
-Movie Picked functionality
+How Movie Picked works?
 
 Movie Picked provided three different level of users:
 1. User No Registred: you can search Movies and read Reviews. 
