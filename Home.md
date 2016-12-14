@@ -4,7 +4,8 @@ I created this application just to refresh my knowledge in the technologies that
 It was just for fun!
 
 But, what is Movie Picked?
-Movie Picked is a Web Application in which you can find Movies, rate it and give it a review. 
+
+Movie Picked is a Web Application (CRUD) in which you can find Movies, rate it and give it a review. 
 I based this application on the next page: http://www.imdb.com/
 
 You can find Movie Picked here:
