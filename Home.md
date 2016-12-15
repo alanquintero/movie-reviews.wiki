@@ -8,6 +8,10 @@ But, what is Movie Picked?
 Movie Picked is a CRUD Web Application in which you can find Movies, rate it and give it a review. 
 I based this application on the next page: http://www.imdb.com/
 
+what is the purpose of Movie Picked?
+
+I would like to have a list of the Movies that I already watched and recommend to watch or not.
+
 You can find Movie Picked here:
 https://moviepicked.herokuapp.com/
 
