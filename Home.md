@@ -10,7 +10,7 @@ I based this application on the next page: http://www.imdb.com/
 
 What is the purpose of Movie Picked?
 
-I would like to have a list of the Movies that I already watched and recommend to watch or not.
+I would like to have a list of the Movies that I already watched and recommend it to watch or not.
 
 You can find Movie Picked here:
 https://moviepicked.herokuapp.com/
