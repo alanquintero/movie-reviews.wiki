@@ -1,8 +1,11 @@
 Movie Picked v2.0
 
-* As a personal challenge, I would like to use Semantic Web to fill the content of the Movies instead of created it manually.
+ As a personal challenge, I would like to implement:
+
+* Use Semantic Web to fill the content of the Movies instead of created it manually.
 I will work with this: http://www.linkedmdb.org/
 * Implement Watched Movie functionality
+* Implement Recommend Movie functionality
 * Use Node.js
 
 
