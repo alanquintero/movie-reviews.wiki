@@ -9,7 +9,7 @@ I am a back-end developer, I practice every day because I love coding.
 I am not a front-end developer then give me some credit because that was a real challenge for me.
 
 👍 
-I would like to say thank you to:
+I would like to say thanks to:
 
 https://www.mkyong.com/
 
