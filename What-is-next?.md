@@ -6,7 +6,7 @@ Movie Picked v2.0
 I will work with this: http://www.linkedmdb.org/
 * Implement Watched Movie functionality
 * Implement Recommend Movie functionality
-* Use Node.js
+* Use Angular and Node.js
 
 
 
