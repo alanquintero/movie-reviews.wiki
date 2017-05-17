@@ -10,6 +10,6 @@ I will work with this: http://www.linkedmdb.org/
 
 
 
-Next version does not have a release date but could be any day in 2017!
+Next version does not have a release date but could be any day!
 
 Wait for it!!!
