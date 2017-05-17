@@ -1,6 +1,6 @@
 Here is the list of the technology used to create Movie Picked:
 * Java 1.6 EE
-* Apache Maven
+* Apache Maven 3
 * Spring Framework 4
 * Spring Security
 * Spring JPA
@@ -24,8 +24,8 @@ Here is the list of the technology used to create Movie Picked:
 * jQuery
 * Ajax
 * JSON
-* HTML
-* CSS
+* HTML5
+* CSS3
 * Bootstrap
 * PostgreSQL
 * Heroku
