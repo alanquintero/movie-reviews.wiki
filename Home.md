@@ -20,6 +20,4 @@ Created by:
 
 Alan Quintero
 
-email: alan_q_b@hotmail.com
-
-LinkedIn: https://mx.linkedin.com/in/alan-quintero-a7770a87
+LinkedIn: https://mx.linkedin.com/in/alan-quintero
